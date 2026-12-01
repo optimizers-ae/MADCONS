@@ -54,13 +54,13 @@ const WorkDeliveredSection = () => {
           transition={{ duration: 0.7, ease: 'easeOut' }}
           className="text-center space-y-3 max-w-3xl mx-auto mb-14"
         >
-          <p className="text-base font-bold uppercase  text-[#C88D2B]">
+          <p className="text-lg sm:text-xl md:text-[22px] font-extrabold uppercase tracking-[0.14em] text-[#C88D2B]">
             RECENT COMPLETED
           </p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#0B132B]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight text-[#0B132B] leading-tight">
             OUR WORK DELIVERED
           </h2>
-          <p className="text-gray-600 text-base sm:text-lg">
+          <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
             Explore some of our successful client collaborations and measurable project outcomes.
           </p>
           <div className="w-16 h-1 bg-[#C88D2B] mx-auto rounded-full mt-2" />
@@ -82,28 +82,28 @@ const WorkDeliveredSection = () => {
                 <img src={proj.image} alt={proj.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#1C1E3D] via-transparent to-transparent opacity-80" />
                 
-                <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1C1E3D]/80 backdrop-blur-md border border-[#C5A059]/40 text-[#DFB15B] text-[11px] font-semibold tracking-wider uppercase">
+                <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#1C1E3D]/80 backdrop-blur-md border border-[#C5A059]/40 text-[#DFB15B] text-xs font-semibold tracking-wider uppercase">
                   {proj.category}
                 </div>
               </div>
 
-              <div className="p-5 flex-1 flex flex-col justify-between bg-[#1C1E3D] text-white">
-                <div className="space-y-2">
-                  <h3 className="text-base font-bold text-white group-hover:text-[#DFB15B] transition-colors leading-snug">
+              <div className="p-5 sm:p-6 flex-1 flex flex-col justify-between bg-[#1C1E3D] text-white">
+                <div className="space-y-2.5">
+                  <h3 className="text-lg sm:text-[19px] font-bold text-white group-hover:text-[#DFB15B] transition-colors leading-snug">
                     {proj.title}
                   </h3>
-                  <p className="text-[14px] sm:text-[15px] text-gray-300 line-clamp-3 leading-relaxed">
+                  <p className="text-[15px] sm:text-base text-gray-300 line-clamp-3 leading-relaxed">
                     {proj.description}
                   </p>
                 </div>
 
-                <div className="pt-4 mt-3 border-t border-gray-800/80 flex items-center justify-between">
-                  <span className="text-[13px] text-[#C5A059] font-medium tracking-wide">
+                <div className="pt-4 mt-4 border-t border-gray-800/80 flex items-center justify-between">
+                  <span className="text-sm text-[#C5A059] font-medium tracking-wide">
                     {proj.timeline}
                   </span>
-                  <a href="#contact" className="cursor-pointer text-xs font-semibold text-gray-300 hover:text-[#C5A059] flex items-center gap-1 transition-colors">
+                  <a href="#contact" className="cursor-pointer text-sm font-semibold text-gray-300 hover:text-[#C5A059] flex items-center gap-1 transition-colors">
                     <span>Details</span>
-                    <ArrowUpRight size={14} />
+                    <ArrowUpRight size={15} />
                   </a>
                 </div>
               </div>

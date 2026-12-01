@@ -198,17 +198,17 @@ const ServicesSection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="text-center space-y-3 max-w-3xl mx-auto mb-10 sm:mb-14"
+          className="text-center space-y-3 max-w-4xl mx-auto mb-10 sm:mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C88D2B]/15 border border-[#C88D2B]/40 text-[#DFB15B] text-[12px] sm:text-lg font-bold tracking-[0.2em] uppercase">
-            <Sparkles size={12} className="text-[#DFB15B]" />
+          <div className="inline-flex items-center justify-center gap-2.5 px-4 sm:px-5 py-2 rounded-full bg-[#C88D2B]/15 border border-[#C88D2B]/40 text-[#DFB15B] text-base sm:text-xl md:text-[17px] font-extrabold tracking-[0.12em] sm:tracking-[0.14em] uppercase">
+            <Sparkles size={18} className="text-[#DFB15B] shrink-0" />
             <span>WHAT WE DO — FOUR PILLARS OF EXPERTISE</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-white leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight text-white leading-tight">
             STRATEGIC ADVISORY & CONSULTING SOLUTIONS
           </h2>
-          <p className="text-gray-300 text-base sm:text-lg max-w-xl mx-auto leading-relaxed">
+          <p className="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             Delivering insight, structure, and execution excellence across four core domains designed to make every decision count and every operation perform better.
           </p>
           <div className="w-16 h-1 bg-[#C88D2B] mx-auto rounded-full mt-2" />
@@ -282,7 +282,7 @@ const ServicesSection = () => {
                         draggable={false}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 pointer-events-none select-none"
                       />
-                      <div className="absolute top-4 left-4 px-3.5 py-1.5 bg-[#1C1E3D]/85 backdrop-blur-md rounded-full text-xs font-bold text-[#DFB15B] uppercase tracking-wider border border-[#C5A059]/30">
+                      <div className="absolute top-4 left-4 px-3.5 py-1.5 bg-[#1C1E3D]/85 backdrop-blur-md rounded-full text-xs sm:text-sm font-bold text-[#DFB15B] uppercase tracking-wider border border-[#C5A059]/30">
                         {service.category}
                       </div>
                     </div>
@@ -297,10 +297,10 @@ const ServicesSection = () => {
                     className="lg:col-span-6 space-y-5 text-left"
                   >
                     <div>
-                      <p className="text-xs sm:text-sm font-extrabold text-[#C88D2B] tracking-[0.2em] uppercase">
+                      <p className="text-base sm:text-lg font-extrabold text-[#C88D2B] tracking-[0.16em] uppercase">
                         {service.category}
                       </p>
-                      <h3 className="text-xl sm:text-2xl md:text-3xl font-black uppercase text-[#0B132B] tracking-tight leading-tight mt-1">
+                      <h3 className="text-2xl sm:text-[1.75rem] lg:text-3xl font-extrabold uppercase text-[#0B132B] tracking-tight leading-tight mt-1">
                         {service.title}
                       </h3>
                     </div>
@@ -310,15 +310,15 @@ const ServicesSection = () => {
                     </p>
 
                     {/* Disciplines / Tags */}
-                    <div className="space-y-2 pt-1">
-                      <p className="text-[13px] font-bold text-gray-500 uppercase tracking-wider">
+                    <div className="space-y-2.5 pt-1">
+                      <p className="text-sm font-bold text-gray-500 uppercase tracking-wider">
                         Key Disciplines & Capabilities:
                       </p>
                       <div className="flex flex-wrap gap-2">
                         {service.tags.map((tag, idx) => (
                           <span
                             key={idx}
-                            className="px-3 py-1 rounded-full text-base sm:text-lg font-semibold bg-[#1C1E3D]/5 text-[#1C1E3D] border border-[#C88D2B]/30 flex items-center gap-1.5 hover:bg-[#C88D2B]/10 transition-colors"
+                            className="px-3.5 py-1.5 rounded-full text-sm sm:text-base font-semibold bg-[#1C1E3D]/5 text-[#1C1E3D] border border-[#C88D2B]/30 flex items-center gap-1.5 hover:bg-[#C88D2B]/10 transition-colors"
                           >
                             <span className="w-1.5 h-1.5 rounded-full bg-[#C88D2B]" />
                             <span>{tag}</span>
@@ -337,10 +337,10 @@ const ServicesSection = () => {
                           }
                         }}
                         tabIndex={i === currentIdx ? 0 : -1}
-                        className="cursor-pointer inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all duration-300 shadow-md group"
+                        className="cursor-pointer inline-flex items-center gap-2 px-7 py-3 rounded-full text-sm sm:text-[15px] font-bold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all duration-300 shadow-md group"
                       >
                         <span>Consult On This Service</span>
-                        <ArrowRight size={15} className="transition-transform group-hover:translate-x-1" />
+                        <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
                       </a>
                     </div>
                   </motion.div>

@@ -221,10 +221,10 @@ const TestimonialsSection = () => {
           transition={{ duration: 0.7, ease: 'easeOut' }}
           className="text-center space-y-3 max-w-3xl mx-auto mb-14"
         >
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#C88D2B]">
+          <p className="text-lg sm:text-xl md:text-[22px] font-extrabold uppercase tracking-[0.14em] text-[#C88D2B]">
             OUR TESTIMONIALS
           </p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#0B132B]">
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight text-[#0B132B] leading-tight">
             WHAT PEOPLE SAY
           </h2>
           <div className="w-16 h-1 bg-[#C88D2B] mx-auto rounded-full mt-2" />
@@ -281,13 +281,13 @@ const TestimonialsSection = () => {
                           />
                         </div>
                         <div>
-                          <h3 className="text-sm font-bold text-[#0B132B] uppercase">
+                          <h3 className="text-base sm:text-lg font-bold text-[#0B132B] uppercase leading-snug">
                             {t.name}
                           </h3>
-                          <p className="text-[11px] text-[#C88D2B] font-semibold">
+                          <p className="text-xs sm:text-sm text-[#C88D2B] font-semibold mt-0.5">
                             {t.role}
                           </p>
-                          <p className="text-[10px] text-gray-500 uppercase">
+                          <p className="text-xs text-gray-500 uppercase">
                             {t.company}
                           </p>
                         </div>
@@ -295,16 +295,16 @@ const TestimonialsSection = () => {
 
                       <div className="flex items-center gap-1 text-amber-400">
                         {[...Array(t.rating)].map((_, i) => (
-                          <Star key={i} size={14} fill="#F59E0B" className="text-amber-400" />
+                          <Star key={i} size={15} fill="#F59E0B" className="text-amber-400" />
                         ))}
                       </div>
 
-                      <p className="text-xs text-gray-600 leading-relaxed italic">
+                      <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed italic">
                         "{t.quote}"
                       </p>
                     </div>
 
-                    <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
+                    <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between text-xs sm:text-sm text-gray-400">
                       <span>Verified Client</span>
                       <span className="text-[#C88D2B] font-semibold">{t.region}</span>
                     </div>

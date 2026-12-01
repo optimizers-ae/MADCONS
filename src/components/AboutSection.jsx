@@ -35,10 +35,10 @@ const  AboutSection = () => {
               whileInView={{ opacity: 1, scale: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.6, delay: 0.3 }}
-              className="absolute -bottom-5 -right-3 sm:bottom-6 sm:-right-6 bg-[#1C1E3D] text-white p-4 sm:p-5 rounded-xl shadow-2xl border-l-4 border-[#C88D2B] max-w-[200px]"
+              className="absolute -bottom-5 -right-3 sm:bottom-6 sm:-right-6 bg-[#1C1E3D] text-white p-4 sm:p-5 rounded-xl shadow-2xl border-l-4 border-[#C88D2B] max-w-[220px]"
             >
               <p className="text-2xl sm:text-3xl font-extrabold text-[#C5A059]">100%</p>
-              <p className="text-xs text-gray-300 font-medium uppercase tracking-wide">Client Satisfaction & Quality Assurance</p>
+              <p className="text-xs sm:text-sm text-gray-300 font-medium uppercase tracking-wide mt-0.5">Client Satisfaction & Quality Assurance</p>
             </motion.div>
           </motion.div>
 
@@ -58,10 +58,10 @@ const  AboutSection = () => {
               transition={{ duration: 0.6 }}
               className="space-y-2"
             >
-              <p className="text-base font-bold uppercase tracking-widest text-[#C88D2B]">
+              <p className="text-lg sm:text-xl md:text-[22px] font-extrabold uppercase tracking-[0.14em] text-[#C88D2B]">
                 WHO WE ARE 
               </p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#0B132B] uppercase tracking-tight leading-tight">
+              <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold text-[#0B132B] uppercase tracking-tight leading-tight">
                 WE THINK DIFFERENTLY. WE WORK STRATEGICALLY
               </h2>
             </motion.div>
@@ -118,10 +118,10 @@ const  AboutSection = () => {
             >
               <a
                 href="#contact"
-                className="cursor-pointer inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all duration-300 shadow-md"
+                className="cursor-pointer inline-flex items-center gap-2 px-7 py-3 rounded-full text-sm sm:text-[15px] font-bold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all duration-300 shadow-md"
               >
                 <span>Request A Consultation</span>
-                <ArrowRight size={16} />
+                <ArrowRight size={17} />
               </a>
             </motion.div>
           </motion.div>

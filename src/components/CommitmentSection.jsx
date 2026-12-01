@@ -48,13 +48,13 @@ const CommitmentSection = () => {
           transition={{ duration: 0.7, ease: 'easeOut' }}
           className="text-center space-y-3 max-w-3xl mx-auto mb-14"
         >
-          <p className="text-xs sm:text-sm font-bold uppercase tracking-widest text-[#C88D2B]">
+          <p className="text-lg sm:text-xl md:text-[22px] font-extrabold uppercase tracking-[0.14em] text-[#C88D2B]">
             WHAT YOU CAN EXPECT
           </p>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-white">
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight text-white leading-tight">
             OUR COMMITMENT TO YOU
           </h2>
-          <p className="text-gray-300 text-base">
+          <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
             Excellence, transparency, and measurable results at every step of your project journey.
           </p>
           <div className="w-16 h-1 bg-[#C88D2B] mx-auto rounded-full mt-2" />
@@ -79,20 +79,20 @@ const CommitmentSection = () => {
                   </div>
 
                   <div>
-                    <h3 className="text-base font-extrabold text-[#0B132B] uppercase tracking-tight leading-snug group-hover:text-[#C88D2B] transition-colors">
+                    <h3 className="text-lg sm:text-[19px] font-extrabold text-[#0B132B] uppercase tracking-tight leading-snug group-hover:text-[#C88D2B] transition-colors">
                       {card.title}
                     </h3>
-                    <p className="text-[11px] font-semibold text-[#C88D2B] uppercase tracking-wider mt-1">
+                    <p className="text-xs sm:text-sm font-semibold text-[#C88D2B] uppercase tracking-wider mt-1">
                       {card.subtitle}
                     </p>
                   </div>
 
-                  <p className="sm:text-sm text-base text-gray-600 leading-relaxed">
+                  <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed">
                     {card.description}
                   </p>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400">
+                <div className="pt-4 mt-4 border-t border-gray-100 flex items-center justify-between text-xs sm:text-sm text-gray-400">
                   <span>Pillar 0{card.id}</span>
                   <span className="w-2 h-2 rounded-full bg-[#C88D2B]" />
                 </div>

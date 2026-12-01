@@ -45,10 +45,10 @@ const ProcessSection = () => {
             className="lg:col-span-4 space-y-6"
           >
             <div className="space-y-2">
-              <p className="text-sm sm:text-base font-bold uppercase tracking-widest text-[#C88D2B]">
+              <p className="text-lg sm:text-xl md:text-[22px] font-extrabold uppercase tracking-[0.14em] text-[#C88D2B]">
                 HOW WE DELIVER
               </p>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-tight text-[#0B132B]">
+              <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight text-[#0B132B] leading-tight">
                 OUR PROCESS
               </h2>
             </div>
@@ -65,15 +65,15 @@ const ProcessSection = () => {
               className="p-5 rounded-2xl bg-white/70 backdrop-blur-md border border-amber-200 shadow-sm space-y-2"
             >
               <p className="text-base font-bold uppercase tracking-wider text-[#C88D2B]">Structured Governance</p>
-              <p className="text-base text-gray-600 leading-relaxed">
+              <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed">
                 Every project is guided by international standards (PMI, ISO) tailored to regional regulatory compliance in Saudi Arabia and the GCC.
               </p>
             </motion.div>
 
             <div className="pt-2">
-              <a href="#contact" className="cursor-pointer inline-flex items-center gap-2 px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all shadow-md">
+              <a href="#contact" className="cursor-pointer inline-flex items-center gap-2 px-7 py-3 rounded-full text-sm sm:text-[15px] font-bold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all shadow-md">
                 <span>Start Your Project</span>
-                <ArrowRight size={15} />
+                <ArrowRight size={16} />
               </a>
             </div>
           </motion.div>
@@ -99,25 +99,25 @@ const ProcessSection = () => {
                       <IconComponent size={20} />
                     </div>
                     
-                    <span className="absolute top-3 right-3 text-xs font-extrabold text-white/90 bg-black/40 px-2.5 py-0.5 rounded-full">
+                    <span className="absolute top-3 right-3 text-xs sm:text-sm font-extrabold text-white/95 bg-black/45 px-3 py-0.5 rounded-full">
                       Step {st.step}
                     </span>
                   </div>
 
                   <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
                     <div>
-                      <h3 className="text-lg sm:text-[14.9px] font-extrabold uppercase text-[#0B132B] tracking-tight group-hover:text-[#C88D2B] transition-colors">
+                      <h3 className="text-lg sm:text-[19px] font-extrabold uppercase text-[#0B132B] tracking-tight leading-snug group-hover:text-[#C88D2B] transition-colors">
                         {st.title}
                       </h3>
-                      <p className="text-[12px] font-semibold text-[#C88D2B] uppercase tracking-wider mt-0.5">
+                      <p className="text-xs sm:text-sm font-semibold text-[#C88D2B] uppercase tracking-wider mt-1">
                         {st.subtitle}
                       </p>
-                      <p className="text-[16px] m:text-[14px] text-gray-600 leading-relaxed mt-2">
+                      <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed mt-2.5">
                         {st.description}
                       </p>
                     </div>
 
-                    <div className="pt-3 border-t border-gray-100 flex items-center justify-between text-[11px] text-gray-400 font-medium">
+                    <div className="pt-3 border-t border-gray-100 flex items-center justify-between text-xs sm:text-sm text-gray-400 font-medium">
                       <span>Phase {st.step}</span>
                       <span className="text-[#C88D2B] font-semibold">Stage Gate</span>
                     </div>

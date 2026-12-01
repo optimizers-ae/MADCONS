@@ -39,7 +39,7 @@ const Hero = () => {
                 <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
               </a>
               <div className="w-[1px] h-8 bg-white/40 my-1" />
-              <span className="text-[9px] font-bold tracking-[0.25em] text-white/70 uppercase [writing-mode:vertical-rl] rotate-180">
+              <span className="text-[12px] font-bold tracking-[0.25em] text-white/70 uppercase [writing-mode:vertical-rl] rotate-180">
                 FOLLOW US
               </span>
             </motion.div>
@@ -53,7 +53,7 @@ const Hero = () => {
             >
               
               {/* Eyebrow Pill (Fade from Top) */}
-              <motion.div
+              {/* <motion.div
                 initial={{ opacity: 0, y: -20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.15 }}
@@ -61,7 +61,7 @@ const Hero = () => {
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-[#DFB15B] shrink-0" />
                 <span>THINK BEYOND. PERFORM BETTER.</span>
-              </motion.div>
+              </motion.div> */}
 
               {/* Main Welcome & Brand Title */}
               <motion.div
@@ -70,10 +70,10 @@ const Hero = () => {
                 transition={{ duration: 0.7, delay: 0.25 }}
                 className="space-y-1"
               >
-                <p className="text-sm font-semibold tracking-wider uppercase text-gray-300">
+                <p className="text-base font-semibold tracking-wider uppercase text-gray-300">
                   Welcome to
                 </p>
-                <div className="tracking-tight font-black uppercase text-3xl md:text-4xl lg:text-[2.6rem] leading-[1.08]">
+                <div className="tracking-tight font-black uppercase text-4xl md:text-4xl lg:text-[2.9rem] leading-[1.08]">
                   <h1 className="tracking-tight inline-block">
                     MADAARIJ
                     {/* <span className="text-white">MADA</span>
@@ -92,7 +92,7 @@ const Hero = () => {
                 transition={{ duration: 0.6, delay: 0.35 }}
                 className="border-l-2 border-[#C88D2B] pl-3 py-1 bg-white/[0.02]"
               >
-                <p className="text-xs sm:text-[13px] font-bold text-amber-200 tracking-wide leading-snug">
+                <p className="text-base font-bold text-amber-200 tracking-wide leading-snug">
                   Turning Complexity Into Clarity.{' '}
                   <span className="text-white">Strategy Into Action.</span>{' '}
                   <span className="text-[#C5A059]">Ambition Into Results.</span>
@@ -106,7 +106,7 @@ const Hero = () => {
                 transition={{ duration: 0.6, delay: 0.45 }}
                 className="space-y-2 text-gray-200 text-sm sm:text-[16px] leading-relaxed"
               >
-                <p className="font-medium text-base  text-white/95">
+                <p className="font-medium text-xl  text-white/95">
                   We believe that better business starts with better thinking.
                 </p>
                 <p className="text-gray-300 text-base sm:text-[16px] leading-relaxed">
@@ -123,9 +123,6 @@ const Hero = () => {
               >
                 <p className=" sm:text-[16px] font-semibold text-amber-100 leading-snug">
                   “We don't just provide services. We create smarter ways forward.”
-                </p>
-                <p className="text-[13px] sm:text-xs text-gray-300 mt-1">
-                  Discover a partner committed to making every decision count and every operation work better.
                 </p>
               </motion.div>
 

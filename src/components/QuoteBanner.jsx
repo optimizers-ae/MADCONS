@@ -19,13 +19,13 @@ const QuoteBanner = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.8, ease: 'easeOut' }}
-            className="lg:col-span-5 space-y-2"
+            className="lg:col-span-5 space-y-2.5"
           >
-            <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#C88D2B]">
-              <Sparkles size={14} />
+            <div className="inline-flex items-center gap-2.5 text-lg sm:text-xl md:text-[22px] font-extrabold uppercase tracking-[0.14em] text-[#C88D2B]">
+              <Sparkles size={18} className="shrink-0" />
               <span>Our Philosophy</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight leading-[1.1] text-white">
+            <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight leading-tight text-white">
               GREAT PROJECTS <br />
               DON'T HAPPEN BY <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#C5A059] via-[#DFB15B] to-[#E8D09E]">
@@ -42,19 +42,19 @@ const QuoteBanner = () => {
             transition={{ duration: 0.8, ease: 'easeOut' }}
             className="lg:col-span-7 space-y-6 lg:border-l lg:border-gray-800/80 lg:pl-10"
           >
-            <p className="text-base sm:text-lg md:text-xl font-medium text-gray-200 leading-relaxed uppercase tracking-wide">
+            <p className="text-lg sm:text-xl md:text-[22px] font-medium text-gray-200 leading-relaxed uppercase tracking-wide">
               THEY ARE BUILT ON STRATEGY, PRECISION, AND DEDICATION. LET US HELP YOU ACHIEVE YOUR HIGHEST POTENTIAL.
             </p>
-            <p className="text-gray-400 text-base leading-relaxed">
+            <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
               We empower organizations across the region with world-class project governance, safeguarding capital investments and ensuring visionary projects are delivered flawlessly.
             </p>
             <div>
               <a
                 href="#contact"
-                className="cursor-pointer inline-flex items-center gap-2 px-7 py-3 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider bg-[#C88D2B] text-white hover:bg-[#D49B28] transition-all duration-300 shadow-xl shadow-[#C88D2B]/20 group"
+                className="cursor-pointer inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm sm:text-[15px] font-bold uppercase tracking-wider bg-[#C88D2B] text-white hover:bg-[#D49B28] transition-all duration-300 shadow-xl shadow-[#C88D2B]/20 group"
               >
                 <span>Partner With Madaarij</span>
-                <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+                <ArrowRight size={17} className="transition-transform group-hover:translate-x-1" />
               </a>
             </div>
           </motion.div>

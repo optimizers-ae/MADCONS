@@ -32,7 +32,7 @@ const Navbar = () => {
 
         <nav className="hidden lg:flex items-center gap-7">
           {navLinks.map((link) => (
-            <a key={link.name} href={link.href} className="text-sm font-medium text-gray-200 hover:text-[#C5A059] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#C5A059] hover:after:w-full after:transition-all">
+            <a key={link.name} href={link.href} className="text-[15px] font-medium text-gray-200 hover:text-[#C5A059] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#C5A059] hover:after:w-full after:transition-all">
               {link.name}
             </a>
           ))}
@@ -41,17 +41,17 @@ const Navbar = () => {
         <div className="hidden sm:flex items-center gap-4">
           <a
             href="#contact"
-            className="cursor-pointer px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white border border-[#C5A059]/60 hover:bg-[#C5A059] hover:text-[#1C1E3D] hover:border-[#C5A059] transition-all duration-300 shadow-sm flex items-center gap-2"
+            className="cursor-pointer px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold uppercase tracking-wider text-white border border-[#C5A059]/60 hover:bg-[#C5A059] hover:text-[#1C1E3D] hover:border-[#C5A059] transition-all duration-300 shadow-sm flex items-center gap-2"
           >
             <span>Get In Touch</span>
-            <ArrowRight size={14} />
+            <ArrowRight size={15} />
           </a>
         </div>
 
         <div className="lg:hidden flex items-center gap-3">
           <a
             href="#contact"
-            className="cursor-pointer px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase text-white border border-[#C5A059]/60 hover:bg-[#C5A059] hover:text-[#1C1E3D] transition-all"
+            className="cursor-pointer px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold uppercase text-white border border-[#C5A059]/60 hover:bg-[#C5A059] hover:text-[#1C1E3D] transition-all"
           >
             Contact
           </a>

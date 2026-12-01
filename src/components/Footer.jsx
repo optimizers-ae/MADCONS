@@ -30,8 +30,8 @@ const Footer = () => {
                 <Phone size={18} />
               </div>
               <div className="text-left">
-                <p className="text-[10px] font-bold text-[#C88D2B] uppercase tracking-wider">Call Us</p>
-                <p className="text-xs sm:text-sm font-semibold text-[#0B132B]">[Your Telephone Number ]</p>
+                <p className="text-xs font-bold text-[#C88D2B] uppercase tracking-wider">Call Us</p>
+                <p className="text-sm sm:text-base font-semibold text-[#0B132B]">[Your Telephone Number ]</p>
               </div>
             </div>
 
@@ -40,8 +40,8 @@ const Footer = () => {
                 <Mail size={18} />
               </div>
               <div className="text-left">
-                <p className="text-[10px] font-bold text-[#C88D2B] uppercase tracking-wider">Email Us</p>
-                <a href="mailto:connect@madcons.com" className="text-xs sm:text-sm font-semibold text-[#0B132B] hover:text-[#C88D2B] transition-colors">
+                <p className="text-xs font-bold text-[#C88D2B] uppercase tracking-wider">Email Us</p>
+                <a href="mailto:connect@madcons.com" className="text-sm sm:text-base font-semibold text-[#0B132B] hover:text-[#C88D2B] transition-colors">
                   connect@madcons.com
                 </a>
               </div>
@@ -49,10 +49,10 @@ const Footer = () => {
 
             <a
               href="#contact"
-              className="cursor-pointer px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-[#C88D2B] text-white hover:bg-[#D49B28] transition-all shadow-md flex items-center justify-center gap-2"
+              className="cursor-pointer px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider bg-[#C88D2B] text-white hover:bg-[#D49B28] transition-all shadow-md flex items-center justify-center gap-2"
             >
               <span>Book Call</span>
-              <ArrowRight size={14} />
+              <ArrowRight size={15} />
             </a>
           </div>
         </motion.div>
@@ -69,7 +69,7 @@ const Footer = () => {
             <div className="flex justify-center md:justify-start">
               <BrandLogo variant="dark" />
             </div>
-            <p className="text-gray-400 text-xs sm:text-sm leading-relaxed max-w-sm mx-auto md:mx-0">
+            <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-sm mx-auto md:mx-0">
               A dynamic and forward-thinking project management consulting firm dedicated to turning visions into reality through strategic planning, precision execution, and measurable results.
             </p>
             <div className="flex items-center justify-center md:justify-start gap-3 pt-2 text-gray-400">
@@ -89,10 +89,10 @@ const Footer = () => {
           </div>
 
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-[#C88D2B]">
+            <h4 className="text-sm sm:text-base font-bold uppercase tracking-widest text-[#C88D2B]">
               Quick Links
             </h4>
-            <ul className="space-y-2 text-xs sm:text-sm text-gray-400">
+            <ul className="space-y-2.5 text-sm sm:text-[15px] text-gray-400">
               <li><a href="#home" className="hover:text-white transition-colors">Home</a></li>
               <li><a href="#about" className="hover:text-white transition-colors">About Us</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">Our Services</a></li>
@@ -102,10 +102,10 @@ const Footer = () => {
           </div>
 
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-[#C88D2B]">
+            <h4 className="text-sm sm:text-base font-bold uppercase tracking-widest text-[#C88D2B]">
               Services
             </h4>
-            <ul className="space-y-2 text-xs sm:text-sm text-gray-400">
+            <ul className="space-y-2.5 text-sm sm:text-[15px] text-gray-400">
               <li><a href="#services" className="hover:text-white transition-colors">Contract Management</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">Risk & Compliance</a></li>
               <li><a href="#services" className="hover:text-white transition-colors">Procurement Oversight</a></li>
@@ -115,23 +115,23 @@ const Footer = () => {
           </div>
 
           <div className="space-y-3">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-[#C88D2B]">
+            <h4 className="text-sm sm:text-base font-bold uppercase tracking-widest text-[#C88D2B]">
               Offices
             </h4>
-            <div className="space-y-2 text-xs text-gray-400">
+            <div className="space-y-2.5 text-sm sm:text-[15px] text-gray-400">
               <div className="flex items-start justify-center md:justify-start gap-2">
-                <MapPin size={14} className="text-[#C88D2B] shrink-0 mt-0.5" />
+                <MapPin size={15} className="text-[#C88D2B] shrink-0 mt-1" />
                 <span>King Fahd Road, Riyadh, Kingdom of Saudi Arabia</span>
               </div>
               <div className="flex items-start justify-center md:justify-start gap-2">
-                <MapPin size={14} className="text-[#C88D2B] shrink-0 mt-0.5" />
+                <MapPin size={15} className="text-[#C88D2B] shrink-0 mt-1" />
                 <span>Business Bay, Downtown Dubai, UAE</span>
               </div>
             </div>
           </div>
         </motion.div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500 text-center sm:text-left">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-gray-500 text-center sm:text-left">
           <p>© {new Date().getFullYear()} MADAARIJ CONSULTING & ADVISORY. ALL RIGHTS RESERVED.</p>
           <div className="flex flex-wrap items-center justify-center sm:justify-end gap-6">
             <a href="#contact" className="hover:text-gray-400 transition-colors">Privacy Policy</a>

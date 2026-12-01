@@ -9,7 +9,7 @@ const BrandLogo = ({ variant = 'dark', className = '' }) => {
       <img
         src={logoSrc}
         alt="MADAARIJ Consulting & Advisory"
-        className="h-8 sm:h-9 md:h-10 w-auto object-contain transition-opacity duration-200"
+        className="h-13  md:h-16 w-auto object-contain transition-opacity duration-200"
       />
     </div>
   )

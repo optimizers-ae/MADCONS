@@ -34,14 +34,14 @@ const ContactBanner = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, ease: 'easeOut' }}
-          className="text-center space-y-3 max-w-3xl mx-auto mb-14 lg:mb-16"
+          className="text-center space-y-3 max-w-4xl mx-auto mb-14 lg:mb-16"
         >
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#C88D2B]/15 border border-[#C88D2B]/40 text-[#C88D2B] text-[10px] sm:text-xs font-bold tracking-[0.2em] uppercase">
-            <MessageSquare size={13} className="text-[#C88D2B]" />
+          <div className="inline-flex items-center justify-center gap-2.5 px-4 sm:px-5 py-2 rounded-full bg-[#C88D2B]/15 border border-[#C88D2B]/40 text-[#C88D2B] text-base sm:text-xl md:text-[22px] font-extrabold tracking-[0.12em] sm:tracking-[0.14em] uppercase">
+            <MessageSquare size={18} className="text-[#C88D2B] shrink-0" />
             <span>CONTACT — START A CONVERSATION</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight text-[#0B132B] leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.5rem] font-extrabold uppercase tracking-tight text-[#0B132B] leading-tight">
             EVERY CHALLENGE IS AN OPPORTUNITY.
             <span className="block text-[#C88D2B] mt-1">
               EVERY OPPORTUNITY BEGINS WITH A CONVERSATION.
@@ -65,7 +65,7 @@ const ContactBanner = () => {
             
             {/* The Provocative Opening */}
             <div className="space-y-3">
-              <h3 className="text-lg sm:text-xl font-black uppercase text-[#0B132B] tracking-tight">
+              <h3 className="text-2xl sm:text-[1.75rem] font-extrabold uppercase text-[#0B132B] tracking-tight leading-tight">
                 Have a challenge? An idea? An ambitious project?
               </h3>
               <p className="text-gray-700 text-base sm:text-lg leading-relaxed">
@@ -88,10 +88,10 @@ const ContactBanner = () => {
                   <Building2 size={18} />
                 </div>
                 <div className="space-y-0.5">
-                  <p className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">
+                  <p className="text-xs font-bold text-gray-500 uppercase tracking-wider">
                     COMPANY NAME
                   </p>
-                  <p className="text-sm font-extrabold text-[#0B132B]">
+                  <p className="text-sm sm:text-base font-extrabold text-[#0B132B]">
                     MADAARIJ <span className="text-[#C88D2B] font-medium">Consulting & Advisory</span>
                   </p>
                 </div>
@@ -106,10 +106,10 @@ const ContactBanner = () => {
                   <Mail size={18} />
                 </div>
                 <div className="space-y-0.5">
-                  <p className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">
+                  <p className="text-xs font-bold text-gray-500 uppercase tracking-wider">
                     EMAIL
                   </p>
-                  <p className="text-sm font-extrabold text-[#0B132B] group-hover:text-[#C88D2B] transition-colors">
+                  <p className="text-sm sm:text-base font-extrabold text-[#0B132B] group-hover:text-[#C88D2B] transition-colors">
                     connect@madcons.com
                   </p>
                 </div>
@@ -121,10 +121,10 @@ const ContactBanner = () => {
                   <Phone size={18} />
                 </div>
                 <div className="space-y-0.5">
-                  <p className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">
+                  <p className="text-xs font-bold text-gray-500 uppercase tracking-wider">
                     PHONE
                   </p>
-                  <p className="text-sm font-extrabold text-[#0B132B]">
+                  <p className="text-sm sm:text-base font-extrabold text-[#0B132B]">
                     [Your Telephone Number]
                   </p>
                 </div>
@@ -136,10 +136,10 @@ const ContactBanner = () => {
                   <MapPin size={18} />
                 </div>
                 <div className="space-y-0.5">
-                  <p className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">
+                  <p className="text-xs font-bold text-gray-500 uppercase tracking-wider">
                     LOCATION
                   </p>
-                  <p className="text-sm font-extrabold text-[#0B132B]">
+                  <p className="text-sm sm:text-base font-extrabold text-[#0B132B]">
                     We are in the UAE.
                   </p>
                 </div>
@@ -159,11 +159,11 @@ const ContactBanner = () => {
           >
             <div className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-10 shadow-xl border border-amber-200/70">
               
-              <div className="space-y-1 pb-4 border-b border-gray-100">
-                <p className="text-xs font-bold text-[#C88D2B] uppercase tracking-widest">
+              <div className="space-y-1.5 pb-4 border-b border-gray-100">
+                <p className="text-sm sm:text-base font-bold text-[#C88D2B] uppercase tracking-widest">
                   DIRECT INQUIRY
                 </p>
-                <h3 className="text-xl sm:text-2xl font-black uppercase text-[#0B132B] tracking-tight">
+                <h3 className="text-2xl sm:text-[1.75rem] font-extrabold uppercase text-[#0B132B] tracking-tight">
                   Send A Direct Message
                 </h3>
                 <p className="text-base text-gray-600">
@@ -176,15 +176,15 @@ const ContactBanner = () => {
                   <div className="w-14 h-14 rounded-full bg-[#C88D2B]/20 text-[#C88D2B] flex items-center justify-center mx-auto">
                     <CheckCircle2 size={32} />
                   </div>
-                  <h4 className="text-lg font-bold text-[#0B132B] uppercase">Message Sent Successfully!</h4>
-                  <p className="text-xs sm:text-sm text-gray-600 max-w-sm mx-auto">
+                  <h4 className="text-xl font-bold text-[#0B132B] uppercase">Message Sent Successfully!</h4>
+                  <p className="text-sm sm:text-base text-gray-600 max-w-sm mx-auto">
                     Thank you for connecting with MADAARIJ Consulting & Advisory. We will reply to your email shortly.
                   </p>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4 pt-4">
                   <div>
-                    <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">
+                    <label className="block text-xs sm:text-sm font-bold text-gray-700 uppercase tracking-wider mb-1.5">
                       Full Name *
                     </label>
                     <input
@@ -193,13 +193,13 @@ const ContactBanner = () => {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder="e.g. Abdullah Al-Mansoor"
-                      className="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5]"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm sm:text-base focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5]"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">
+                      <label className="block text-xs sm:text-sm font-bold text-gray-700 uppercase tracking-wider mb-1.5">
                         Corporate Email *
                       </label>
                       <input
@@ -208,11 +208,11 @@ const ContactBanner = () => {
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         placeholder="e.g. name@company.ae"
-                        className="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5]"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm sm:text-base focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5]"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">
+                      <label className="block text-xs sm:text-sm font-bold text-gray-700 uppercase tracking-wider mb-1.5">
                         Phone Number
                       </label>
                       <input
@@ -220,13 +220,13 @@ const ContactBanner = () => {
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         placeholder="e.g. +971 50 123 4567"
-                        className="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5]"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm sm:text-base focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5]"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-1">
+                    <label className="block text-xs sm:text-sm font-bold text-gray-700 uppercase tracking-wider mb-1.5">
                       Your Message / Challenge *
                     </label>
                     <textarea
@@ -235,25 +235,25 @@ const ContactBanner = () => {
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       placeholder="Tell us about your challenge, idea, or ambitious project..."
-                      className="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-xs sm:text-sm focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5] resize-none"
+                      className="w-full px-4 py-3 rounded-xl border border-gray-200 text-sm sm:text-base focus:outline-none focus:border-[#C88D2B] focus:ring-2 focus:ring-[#C88D2B]/20 transition-all bg-[#FAF8F5] resize-none"
                     />
                   </div>
 
                   <div className="pt-2 flex flex-col sm:flex-row items-center gap-3">
                     <button
                       type="submit"
-                      className="cursor-pointer w-full sm:w-auto px-7 py-3 rounded-full text-xs font-extrabold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all duration-300 shadow-md flex items-center justify-center gap-2 group"
+                      className="cursor-pointer w-full sm:w-auto px-7 py-3.5 rounded-full text-sm sm:text-[15px] font-extrabold uppercase tracking-wider bg-[#1C1E3D] text-white hover:bg-[#C88D2B] hover:text-[#1C1E3D] transition-all duration-300 shadow-md flex items-center justify-center gap-2 group"
                     >
                       <span>SEND INQUIRY</span>
-                      <Send size={14} className="transition-transform group-hover:translate-x-1" />
+                      <Send size={15} className="transition-transform group-hover:translate-x-1" />
                     </button>
 
                     <a
                       href="mailto:connect@madcons.com"
-                      className="cursor-pointer text-xs font-bold text-[#C88D2B] hover:text-[#0B132B] transition-colors flex items-center gap-1.5 py-2 px-3"
+                      className="cursor-pointer text-sm font-bold text-[#C88D2B] hover:text-[#0B132B] transition-colors flex items-center gap-1.5 py-2 px-3"
                     >
                       <span>Or Email Us Directly</span>
-                      <ArrowRight size={13} />
+                      <ArrowRight size={14} />
                     </a>
                   </div>
                 </form>
