@@ -31,7 +31,9 @@ const Footer = () => {
               </div>
               <div className="text-left">
                 <p className="text-xs font-bold text-[#C88D2B] uppercase tracking-wider">Call Us</p>
-                <p className="text-sm sm:text-base font-semibold text-[#0B132B]">[Your Telephone Number ]</p>
+                <a href="tel:+971522172292" className="text-sm sm:text-base font-semibold text-[#0B132B] hover:text-[#C88D2B] transition-colors">
+                  +971 52 217 2292
+                </a>
               </div>
             </div>
 
@@ -119,10 +121,10 @@ const Footer = () => {
               Offices
             </h4>
             <div className="space-y-2.5 text-sm sm:text-[15px] text-gray-400">
-              <div className="flex items-start justify-center md:justify-start gap-2">
+              {/* <div className="flex items-start justify-center md:justify-start gap-2">
                 <MapPin size={15} className="text-[#C88D2B] shrink-0 mt-1" />
                 <span>King Fahd Road, Riyadh, Kingdom of Saudi Arabia</span>
-              </div>
+              </div> */}
               <div className="flex items-start justify-center md:justify-start gap-2">
                 <MapPin size={15} className="text-[#C88D2B] shrink-0 mt-1" />
                 <span>Business Bay, Downtown Dubai, UAE</span>

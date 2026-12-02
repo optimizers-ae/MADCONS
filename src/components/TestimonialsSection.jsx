@@ -22,7 +22,7 @@ const testimonials = [
   },
   {
     id: 2,
-    name: 'Elena Rostova',
+    name: 'Marcus Vance',
     role: 'Chief Strategy Officer',
     company: 'NexaTech Global',
     avatar: testimonial2,
@@ -32,7 +32,7 @@ const testimonials = [
   },
   {
     id: 3,
-    name: 'Marcus Vance',
+    name: 'Elena Rostova',
     role: 'Director of Infrastructure',
     company: 'Horizon Holdings',
     avatar: testimonial3,
@@ -325,7 +325,7 @@ const TestimonialsSection = () => {
                   idx === (currentIndex % testimonials.length)
                     ? 'w-7 h-2.5 bg-[#C88D2B] rounded-full shadow-sm'
                     : 'w-2.5 h-2.5 bg-gray-300 hover:bg-gray-400 rounded-full'
-                }`}
+                }`}Add this 
                 aria-label={`Go to slide ${idx + 1}`}
               />
             ))}

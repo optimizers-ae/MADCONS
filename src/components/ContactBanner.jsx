@@ -116,19 +116,22 @@ const ContactBanner = () => {
               </a>
 
               {/* Phone */}
-              <div className="p-4 rounded-xl bg-white border border-amber-200/70 shadow-sm flex items-start gap-3.5 hover:border-[#C88D2B] transition-colors">
-                <div className="w-10 h-10 rounded-lg bg-[#FAF3E8] border border-[#C88D2B]/30 flex items-center justify-center text-[#C88D2B] shrink-0">
+              <a
+                href="tel:+971522172292"
+                className="p-4 rounded-xl bg-white border border-amber-200/70 shadow-sm flex items-start gap-3.5 hover:border-[#C88D2B] hover:shadow-md transition-all group"
+              >
+                <div className="w-10 h-10 rounded-lg bg-[#FAF3E8] border border-[#C88D2B]/30 flex items-center justify-center text-[#C88D2B] shrink-0 group-hover:bg-[#C88D2B] group-hover:text-white transition-colors">
                   <Phone size={18} />
                 </div>
                 <div className="space-y-0.5">
                   <p className="text-xs font-bold text-gray-500 uppercase tracking-wider">
                     PHONE
                   </p>
-                  <p className="text-sm sm:text-base font-extrabold text-[#0B132B]">
-                    [Your Telephone Number]
+                  <p className="text-sm sm:text-base font-extrabold text-[#0B132B] group-hover:text-[#C88D2B] transition-colors">
+                    +971 52 217 2292
                   </p>
                 </div>
-              </div>
+              </a>
 
               {/* Location */}
               <div className="p-4 rounded-xl bg-white border border-amber-200/70 shadow-sm flex items-start gap-3.5 hover:border-[#C88D2B] transition-colors">
